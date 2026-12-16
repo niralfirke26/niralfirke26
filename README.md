@@ -102,20 +102,12 @@ Web app that turns a topic or prompt into a **well-structured, professional blog
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=niralfirke26&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=niralfirke26&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niralfirke26&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=niralfirke26&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=niralfirke26&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=niralfirke26&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20graph" />
 </p>
 
 ---
